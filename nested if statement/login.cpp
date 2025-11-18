@@ -31,7 +31,7 @@ main(){
    
 	string nat="afghan";
 	string name;
-	string fname;
+	string fname="jhon";
 
 	
 	string nationality;

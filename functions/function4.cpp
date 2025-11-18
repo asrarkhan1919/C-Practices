@@ -106,7 +106,7 @@ void clock(int min){
 	
 	for (int i=1; i<=min; i++){
 			if(i==60){
-				hour+1
+				hour+1;
 			}
 	}
 
@@ -120,7 +120,7 @@ void clock(int min){
 
 int main(){
   
-clock(200);
+clock(399);
 }
 
 

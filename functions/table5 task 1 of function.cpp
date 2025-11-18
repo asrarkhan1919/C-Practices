@@ -113,7 +113,7 @@ void clock(int min){
 
 int main(){
   
-clock(200);
+clock(120);
 }
 
 
